@@ -1,0 +1,3204 @@
+{
+ "_frame": "meters, degrees. x aft of the nose tip, y LEFT of centerline, z above the reference line = center of the body circle (radius 3.010). x = (Boeing body station - 239 in) * 0.0254. Wing heights are for the drawn wing; add wing.flight_rise_at in flight.",
+ "_warning": "The hose, basket and boom belong to the KC-10 only and come from photo fits; the airframe is the DC-10-30 drawing. The stowed boom ends 0.1 m BEHIND the tail engine cone.",
+ "overall": {
+  "length": {
+   "v": 55.35,
+   "src": "Boeing DC-10 airport planning document p15 (181 ft 7.2 in); USAF 181 ft 7 in",
+   "conf": "drawing",
+   "tol": 0.05,
+   "note": "nose tip to the tip of the tail engine plug (CAD 55.38)"
+  },
+  "length_with_stowed_boom": {
+   "v": 55.5,
+   "src": "boom fits, 6 photos",
+   "conf": "measured-photo",
+   "tol": 0.15
+  },
+  "fuselage_length": {
+   "v": 51.97,
+   "src": "Boeing DC-10 airport planning document p15",
+   "conf": "drawing"
+  },
+  "span": {
+   "v": 50.39,
+   "src": "Boeing DC-10 airport planning document p15 (165 ft 4 in); USAF 165 ft 4.5 in = 50.41",
+   "conf": "drawing",
+   "tol": 0.03
+  },
+  "height": {
+   "v": 17.7,
+   "src": "USAF 58 ft 1 in; Boeing 17.55 nominal, 17.42 to 17.86",
+   "conf": "published",
+   "tol": 0.2
+  },
+  "fuselage_diameter": {
+   "v": 6.02,
+   "src": "Boeing DC-10 airport planning document p24 (237 in)",
+   "conf": "drawing"
+  },
+  "fin_tip_z": {
+   "v": 12.475,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "ground_z_at_nose_gear": {
+   "v": -5.27,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "ground_z_at_main_gear": {
+   "v": -5.22,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "ground_pitch_deg_nose_down": {
+   "v": -0.13,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "the body sits 0.13 deg nose UP on the drawn tires, near enough level"
+  },
+  "ground_clearances": {
+   "v": {
+    "crown": [
+     8.25,
+     8.56
+    ],
+    "nose_tip": [
+     5.26,
+     5.66
+    ],
+    "door1_sill": [
+     4.8,
+     5.16
+    ],
+    "belly": [
+     2.24,
+     2.54
+    ],
+    "wing_fairing": [
+     2.36
+    ],
+    "nacelle": [
+     0.86,
+     1.09
+    ],
+    "wing_tip": [
+     4.37,
+     4.95
+    ],
+    "stab_tip": [
+     7.14,
+     7.57
+    ],
+    "fin_tip": [
+     17.42,
+     17.86
+    ],
+    "engine2_inlet_center": [
+     9.83,
+     10.13
+    ],
+    "engine2_top": [
+     11.23
+    ],
+    "engine2_exhaust": [
+     8.99,
+     9.42
+    ]
+   },
+   "src": "Boeing DC-10 airport planning document p19",
+   "conf": "drawing"
+  },
+  "length_airframe": {
+   "v": 55.35,
+   "src": "Boeing DC-10 airport planning document p15 (181 ft 7.2 in); USAF 181 ft 7 in",
+   "conf": "drawing",
+   "tol": 0.05,
+   "note": "nose tip to the tip of the tail engine plug (CAD 55.38)"
+  }
+ },
+ "fuselage": {
+  "section": {
+   "v": [
+    [
+     0.0,
+     3.01
+    ],
+    [
+     0.779,
+     2.907
+    ],
+    [
+     1.505,
+     2.607
+    ],
+    [
+     2.128,
+     2.128
+    ],
+    [
+     2.607,
+     1.505
+    ],
+    [
+     2.907,
+     0.779
+    ],
+    [
+     3.01,
+     0.0
+    ],
+    [
+     2.907,
+     -0.779
+    ],
+    [
+     2.607,
+     -1.505
+    ],
+    [
+     2.128,
+     -2.128
+    ],
+    [
+     1.505,
+     -2.607
+    ],
+    [
+     0.779,
+     -2.907
+    ],
+    [
+     0.0,
+     -3.01
+    ]
+   ],
+   "src": "Boeing DC-10 airport planning document p24; Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "[y,z] right half: a true circle, radius 3.010"
+  },
+  "nose_profile": {
+   "v": [
+    {
+     "x": 0.0,
+     "z_top": -0.4,
+     "z_bot": -0.4,
+     "half_width": 0.0
+    },
+    {
+     "x": 0.05,
+     "z_top": -0.151,
+     "z_bot": -0.602,
+     "half_width": 0.226
+    },
+    {
+     "x": 0.15,
+     "z_top": 0.017,
+     "z_bot": -0.765,
+     "half_width": 0.4
+    },
+    {
+     "x": 0.3,
+     "z_top": 0.185,
+     "z_bot": -0.928,
+     "half_width": 0.577
+    },
+    {
+     "x": 0.5,
+     "z_top": 0.357,
+     "z_bot": -1.09,
+     "half_width": 0.757
+    },
+    {
+     "x": 0.75,
+     "z_top": 0.538,
+     "z_bot": -1.25,
+     "half_width": 0.938
+    },
+    {
+     "x": 1,
+     "z_top": 0.715,
+     "z_bot": -1.384,
+     "half_width": 1.094
+    },
+    {
+     "x": 1.3,
+     "z_top": 1.017,
+     "z_bot": -1.523,
+     "half_width": 1.255
+    },
+    {
+     "x": 1.6,
+     "z_top": 1.322,
+     "z_bot": -1.644,
+     "half_width": 1.397
+    },
+    {
+     "x": 2,
+     "z_top": 1.599,
+     "z_bot": -1.787,
+     "half_width": 1.563
+    },
+    {
+     "x": 2.5,
+     "z_top": 1.844,
+     "z_bot": -1.944,
+     "half_width": 1.746
+    },
+    {
+     "x": 3,
+     "z_top": 2.037,
+     "z_bot": -2.085,
+     "half_width": 1.911
+    },
+    {
+     "x": 3.5,
+     "z_top": 2.199,
+     "z_bot": -2.213,
+     "half_width": 2.061
+    },
+    {
+     "x": 4,
+     "z_top": 2.339,
+     "z_bot": -2.33,
+     "half_width": 2.199
+    },
+    {
+     "x": 5,
+     "z_top": 2.569,
+     "z_bot": -2.533,
+     "half_width": 2.437
+    },
+    {
+     "x": 6,
+     "z_top": 2.737,
+     "z_bot": -2.701,
+     "half_width": 2.631
+    },
+    {
+     "x": 7,
+     "z_top": 2.85,
+     "z_bot": -2.832,
+     "half_width": 2.785
+    },
+    {
+     "x": 8,
+     "z_top": 2.927,
+     "z_bot": -2.925,
+     "half_width": 2.897
+    },
+    {
+     "x": 9,
+     "z_top": 2.979,
+     "z_bot": -2.983,
+     "half_width": 2.971
+    }
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "tail_profile": {
+   "v": [
+    {
+     "x": 33.2,
+     "z_top": 3.01,
+     "z_bot": -3.01,
+     "half_width": 3.01
+    },
+    {
+     "x": 34,
+     "z_top": 2.998,
+     "z_bot": -3.01,
+     "half_width": 3.009
+    },
+    {
+     "x": 35,
+     "z_top": 2.968,
+     "z_bot": -3.01,
+     "half_width": 3.002
+    },
+    {
+     "x": 36,
+     "z_top": 2.93,
+     "z_bot": -3.01,
+     "half_width": 2.988
+    },
+    {
+     "x": 37,
+     "z_top": 2.887,
+     "z_bot": -3.01,
+     "half_width": 2.966
+    },
+    {
+     "x": 37.68,
+     "z_top": 2.855,
+     "z_bot": -3.013,
+     "half_width": 2.945
+    },
+    {
+     "x": 38.5,
+     "z_top": 2.815,
+     "z_bot": -2.99,
+     "half_width": 2.913
+    },
+    {
+     "x": 39.5,
+     "z_top": 2.764,
+     "z_bot": -2.91,
+     "half_width": 2.856
+    },
+    {
+     "x": 40.5,
+     "z_top": 2.711,
+     "z_bot": -2.783,
+     "half_width": 2.774
+    },
+    {
+     "x": 41.5,
+     "z_top": 2.656,
+     "z_bot": -2.618,
+     "half_width": 2.65
+    },
+    {
+     "x": 42.5,
+     "z_top": 2.601,
+     "z_bot": -2.425,
+     "half_width": 2.513
+    },
+    {
+     "x": 43.6,
+     "z_top": 2.538,
+     "z_bot": -2.186,
+     "half_width": 2.321
+    },
+    {
+     "x": 44.5,
+     "z_top": 2.486,
+     "z_bot": -1.975,
+     "half_width": 2.118
+    },
+    {
+     "x": 45.5,
+     "z_top": 2.427,
+     "z_bot": -1.711,
+     "half_width": 1.86
+    },
+    {
+     "x": 46.5,
+     "z_top": 2.367,
+     "z_bot": -1.432,
+     "half_width": 1.599
+    },
+    {
+     "x": 47.5,
+     "z_top": 2.307,
+     "z_bot": -1.154,
+     "half_width": 1.346
+    },
+    {
+     "x": 48.5,
+     "z_top": 2.244,
+     "z_bot": -0.875,
+     "half_width": 1.129
+    },
+    {
+     "x": 49.5,
+     "z_top": 2.144,
+     "z_bot": -0.596,
+     "half_width": 0.907
+    },
+    {
+     "x": 50.5,
+     "z_top": 2.055,
+     "z_bot": -0.315,
+     "half_width": 0.68
+    },
+    {
+     "x": 51,
+     "z_top": 2.02,
+     "z_bot": -0.077,
+     "half_width": 0.55
+    },
+    {
+     "x": 51.5,
+     "z_top": 1.85,
+     "z_bot": 0.295,
+     "half_width": 0.42
+    },
+    {
+     "x": 51.9,
+     "z_top": 1.45,
+     "z_bot": 0.801,
+     "half_width": 0.077
+    }
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "z_top aft of x 49.85 and half width aft of 47.25 are hidden in the drawing: read from photos, +-0.1"
+  },
+  "constant_section": {
+   "v": [
+    12.0,
+    33.1
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "belly stays flat to x 37.68; crown starts down at 33.1; half width full from 10.5 to 33.7"
+  },
+  "tail_cone_end": {
+   "v": {
+    "x": 51.99,
+    "z": 1.17
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "blunt, rounded end between z 0.7 and 1.9"
+  },
+  "radome_joint": {
+   "v": [
+    [
+     0.65,
+     0.47
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     0.92,
+     -1.34
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "nose_black_cap": {
+   "v": {
+    "x_max": 0.59,
+    "diameter": 1.24
+   },
+   "src": "79-1951 from above (3.5 px), 87-0119 front",
+   "conf": "measured-photo",
+   "tol": 0.06,
+   "note": "the black disc is SMALLER than the radome; radome behind it is body gray"
+  },
+  "belly_fairing": {
+   "v": {
+    "x": [
+     19.6,
+     39.8
+    ],
+    "z_bottom": -2.97,
+    "front_lobe_x": [
+     19.61,
+     21.88
+    ],
+    "aft_point": [
+     39.8,
+     -2.18
+    ]
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "side outline in ortho_vectors side chains 4,20,31"
+  },
+  "cockpit_windows": {
+   "v": {
+    "windshield_x": [
+     1.07,
+     1.9
+    ],
+    "windshield_z": [
+     0.7,
+     1.22
+    ],
+    "side1_x": [
+     1.72,
+     2.46
+    ],
+    "side1_z": [
+     0.55,
+     1.26
+    ],
+    "side2_x": [
+     2.43,
+     3.15
+    ],
+    "side2_z": [
+     0.52,
+     1.27
+    ],
+    "frame_x": [
+     0.92,
+     3.22
+    ],
+    "frame_z": [
+     0.46,
+     1.34
+    ]
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "three panes a side; exact outlines: side chains 50,49,44,29; top 44,51,48,10; front 23,24,34,35. Frames are bare light metal/white"
+  },
+  "doors": {
+   "crew_L1_R1": {
+    "v": {
+     "x": [
+      4.65,
+      5.47
+     ],
+     "z": [
+      -0.46,
+      1.47
+     ]
+    },
+    "src": "Boeing DC-10-30 CAD 3-view",
+    "conf": "drawing",
+    "note": "solid black outline"
+   },
+   "door_2_L_R": {
+    "v": {
+     "x": [
+      14.13,
+      15.2
+     ],
+     "z": [
+      -0.46,
+      1.47
+     ]
+    },
+    "src": "Boeing DC-10-30 CAD 3-view side view; ACAP p28 STA 816; photo fit 14.1 to 15.5",
+    "conf": "drawing",
+    "tol": 0.1,
+    "note": "dashed black outline, text SECONDARY ENTRANCE / TRY FORWARD DOOR FIRST. The CAD TOP view shows it 0.5 m forward (13.62 to 14.69): ignore that"
+   },
+   "door_3_L_R": {
+    "v": {
+     "x": [
+      25.94,
+      27.01
+     ],
+     "z": [
+      -0.46,
+      1.47
+     ]
+    },
+    "src": "Boeing DC-10-30 CAD 3-view",
+    "conf": "drawing",
+    "note": "thin line only, body color"
+   },
+   "door_4_L_R": {
+    "v": {
+     "x": [
+      41.14,
+      42.21
+     ],
+     "z": [
+      -0.46,
+      1.47
+     ]
+    },
+    "src": "Boeing DC-10-30 CAD 3-view",
+    "conf": "drawing",
+    "note": "thin line only"
+   },
+   "main_cargo_L": {
+    "v": {
+     "x": [
+      9.8,
+      13.36
+     ],
+     "z": [
+      -0.46,
+      2.25
+     ]
+    },
+    "src": "Boeing DC-10 airport planning document p28 (center STA 695, 140 x 102 in); photo 9.75 to 13.45, z -0.5 to 2.3",
+    "conf": "drawing",
+    "tol": 0.1,
+    "note": "LEFT side only; hinge fairing line along the top"
+   },
+   "bulk_L": {
+    "v": {
+     "x": [
+      42.87,
+      43.71
+     ],
+     "z": [
+      -2.29,
+      -0.97
+     ]
+    },
+    "src": "Boeing DC-10-30 CAD 3-view",
+    "conf": "drawing",
+    "note": "DC-10 airliner door; NOT seen on the KC-10: leave out"
+   }
+  },
+  "windows": {
+   "v": [
+    {
+     "x": 22.72,
+     "z": 0.62,
+     "w": 0.27,
+     "h": 0.42
+    },
+    {
+     "x": 32.9,
+     "z": 0.67,
+     "w": 0.27,
+     "h": 0.42
+    }
+   ],
+   "src": "87-0119, 79-1948 fits",
+   "conf": "measured-photo",
+   "tol": 0.1,
+   "note": "only two oval windows a side, plus a small round one in each door"
+  },
+  "receptacle": {
+   "v": {
+    "x": [
+     3.55,
+     4.2
+    ],
+    "y": [
+     -0.22,
+     0.22
+    ],
+    "z": 2.1
+   },
+   "src": "79-1951 from above (3.5 px)",
+   "conf": "measured-photo",
+   "tol": 0.1
+  },
+  "receptacle_marking": {
+   "v": {
+    "outline_x": [
+     2.27,
+     4.8
+    ],
+    "half_width_rear": 0.74,
+    "half_width_front": 0.45,
+    "cross_bar_x": 2.75,
+    "line_width": 0.07,
+    "ladder_x": [
+     2.8,
+     3.5
+    ]
+   },
+   "src": "79-1951, 87-0118 from above",
+   "conf": "measured-photo",
+   "tol": 0.1,
+   "note": "black outline, rounded at the front; center line with short cross bars between bar and slot; white serial (870119) at x 2.0 above the windshield"
+  },
+  "crown_items": {
+   "v": [
+    {
+     "x": 6.27,
+     "what": "small square plate"
+    },
+    {
+     "x": 7.9,
+     "what": "low teardrop blister"
+    },
+    {
+     "x": 9.3,
+     "what": "small blade"
+    },
+    {
+     "x": 10.8,
+     "what": "small blade"
+    },
+    {
+     "x": 12.2,
+     "what": "tall white swept blade, 0.5 high"
+    },
+    {
+     "x": 14.15,
+     "what": "two small white lamps, y +-0.2"
+    },
+    {
+     "x": 17.6,
+     "what": "disc on a post, 0.35 high, 0.6 across"
+    },
+    {
+     "x": 22.3,
+     "what": "small blade"
+    },
+    {
+     "x": 24.4,
+     "what": "red beacon"
+    },
+    {
+     "x": 26.6,
+     "what": "flat white box 1.0 x 0.8"
+    },
+    {
+     "x": 28.5,
+     "what": "thin whip blade"
+    }
+   ],
+   "src": "79-1951 from above; 87-0118; 79-1951 side",
+   "conf": "measured-photo",
+   "tol": 0.5
+  },
+  "apu_exhaust": {
+   "v": {
+    "x": [
+     47.0,
+     48.9
+    ],
+    "y": -0.95,
+    "z": -0.2
+   },
+   "src": "1997 rear-right fit; ramp photos",
+   "conf": "measured-photo",
+   "tol": 0.4,
+   "note": "right side of the tail: a bare-metal scoop with a dark opening at its FRONT end (x 48.7 by the fit), brown soot behind"
+  },
+  "boom_operator_station": {
+   "v": {
+    "x": [
+     38.6,
+     41.6
+    ],
+    "half_width": 0.75,
+    "z_bottom": -3.02,
+    "side_window_x": [
+     39.7,
+     40.5
+    ],
+    "side_window_z": [
+     -2.85,
+     -2.6
+    ],
+    "recess_x": [
+     41.3,
+     43.1
+    ],
+    "recess_half_width_front": 0.72,
+    "recess_half_width_aft": 0.55,
+    "yellow_stripe_end_x": 40.4
+   },
+   "src": "N110KC from below (9.9 px); 2007 and flickr side fits",
+   "conf": "measured-photo",
+   "tol": 0.3,
+   "note": "a shallow tub on the belly, blunt at the rear with a flat window wall facing aft; behind it an open dark recess up to the boom pivot. White side plates each carry one square window and a small round lamp"
+  },
+  "belly_slots": "see lights.pilot_director",
+  "tail_cone_end_x": {
+   "v": 51.99,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "belly_items": {
+   "v": [
+    {
+     "what": "pilot director slots",
+     "see": "lights.pilot_director"
+    },
+    {
+     "what": "keel stripe",
+     "see": "lights.keel_stripe"
+    },
+    {
+     "what": "boom operator station",
+     "see": "fuselage.boom_operator_station"
+    },
+    {
+     "what": "hose mouth",
+     "see": "hose.exit_hole"
+    }
+   ],
+   "src": "see each",
+   "conf": "measured-photo"
+  }
+ },
+ "wing": {
+  "planform": {
+   "v": [
+    {
+     "y": 3.01,
+     "x_le": 21.7,
+     "x_te": 33.55
+    },
+    {
+     "y": 5,
+     "x_le": 23.26,
+     "x_te": 33.84
+    },
+    {
+     "y": 7.34,
+     "x_le": 25.09,
+     "x_te": 34.17
+    },
+    {
+     "y": 8.26,
+     "x_le": 25.81,
+     "x_te": 34.3
+    },
+    {
+     "y": 9.48,
+     "x_le": 26.77,
+     "x_te": 34.48
+    },
+    {
+     "y": 12,
+     "x_le": 28.74,
+     "x_te": 35.66
+    },
+    {
+     "y": 15,
+     "x_le": 31.09,
+     "x_te": 37.06
+    },
+    {
+     "y": 18.09,
+     "x_le": 33.51,
+     "x_te": 38.5
+    },
+    {
+     "y": 22.74,
+     "x_le": 37.15,
+     "x_te": 40.68
+    },
+    {
+     "y": 25.02,
+     "x_le": 38.94,
+     "x_te": 41.74
+    }
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "le_line": {
+   "v": [
+    [
+     3.01,
+     21.7
+    ],
+    [
+     25.02,
+     38.94
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "[y,x], one straight line"
+  },
+  "te_line": {
+   "v": [
+    [
+     3.01,
+     33.55
+    ],
+    [
+     9.48,
+     34.48
+    ],
+    [
+     25.21,
+     41.83
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "te_kink_y": {
+   "v": 9.48,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "le_sweep_deg": {
+   "v": 38.1,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "quarter_chord_sweep_deg": {
+   "v": 35,
+   "src": "commonly published; drawing gives 35.2 outboard of the kink",
+   "conf": "drawing",
+   "tol": 0.3
+  },
+  "tip": {
+   "v": {
+    "y": 25.21,
+    "x_le": 38.94,
+    "x_te": 41.83,
+    "chord": 2.89
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "cut off square; bare metal and red/green lamp at the front corner"
+  },
+  "root_chord_at_body": {
+   "v": 11.85,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "winglet": "none",
+  "front_upper": {
+   "v": [
+    [
+     3.0,
+     -0.65
+    ],
+    [
+     25.17,
+     0.04
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "front_lower": {
+   "v": [
+    [
+     4.75,
+     -2.05
+    ],
+    [
+     8.18,
+     -1.25
+    ],
+    [
+     9.73,
+     -1.14
+    ],
+    [
+     13.56,
+     -0.93
+    ],
+    [
+     19.06,
+     -0.58
+    ],
+    [
+     25.17,
+     -0.24
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "mean_dihedral_deg": {
+   "v": 4.5,
+   "src": "Boeing DC-10-30 CAD 3-view front view, lower surface kink to tip 3.3, inboard about 7",
+   "conf": "drawing",
+   "tol": 1.0
+  },
+  "thickness": {
+   "v": {
+    "root": 1.65,
+    "kink": 0.75,
+    "tip": 0.28
+   },
+   "src": "Boeing DC-10-30 CAD 3-view front view, envelope",
+   "conf": "drawing",
+   "tol": 0.15,
+   "note": "envelope of the front view, includes wash-out"
+  },
+  "incidence_deg": {
+   "v": 3,
+   "src": "typical, no source found",
+   "conf": "estimated",
+   "tol": 2
+  },
+  "parked_tip_z": {
+   "v": [
+    -0.85,
+    -0.27
+   ],
+   "src": "Boeing DC-10 airport planning document p19 tip clearance 4.37 to 4.95",
+   "conf": "drawing",
+   "tol": 0.1,
+   "note": "the drawing shows -0.04: the drawn wing is NOT a parked, fueled wing"
+  },
+  "flight_rise_at": {
+   "v": [
+    [
+     9.48,
+     0.1
+    ],
+    [
+     17,
+     0.45
+    ],
+    [
+     25.2,
+     0.9
+    ]
+   ],
+   "src": "tip trailing edge in 5 in-flight fits: z 0.23, 0.65, 0.70, 1.01, 1.12, 1.55, median 0.85 against 0.04 below the line in the drawing",
+   "conf": "measured-photo",
+   "tol": 0.4,
+   "note": "[y, rise above the DRAWING]; from a parked wing it is about 1.4"
+  },
+  "slats": {
+   "v": {
+    "inner_y": [
+     3.01,
+     7.77
+    ],
+    "outer_y": [
+     8.69,
+     24.55
+    ],
+    "joints_y": [
+     11.5,
+     13.8,
+     16.1,
+     18.4,
+     20.7
+    ]
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "flap_fairings": {
+   "v": [
+    {
+     "y": 6.3
+    },
+    {
+     "y": 12.4
+    },
+    {
+     "y": 16.3
+    }
+   ],
+   "src": "N110KC and 380th AEW belly fits, both wings",
+   "conf": "measured-photo",
+   "tol": 0.4,
+   "note": "THREE a side, deep flat blades with a sharp lower rear corner, about 2.7 long and 0.9 deep, ending at the trailing edge"
+  },
+  "control_spans": {
+   "v": {
+    "inboard_flap": [
+     3.01,
+     7.34
+    ],
+    "inboard_aileron": [
+     7.34,
+     9.43
+    ],
+    "outboard_flap": [
+     9.48,
+     17.66
+    ],
+    "outboard_aileron": [
+     18.09,
+     22.74
+    ],
+    "spoiler_inner": [
+     4.09,
+     7.14
+    ],
+    "spoiler_outer": [
+     10.25,
+     17.14
+    ],
+    "spoiler_joints": [
+     11.9,
+     13.5,
+     15.2
+    ]
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "control_chords": {
+   "v": {
+    "inboard_flap_front_x": [
+     31.57,
+     32.18
+    ],
+    "outboard_from_top_chains": [
+     12,
+     20,
+     25
+    ]
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "exact lines: ortho_vectors top chains 12, 14, 20, 25, 36"
+  },
+  "parked_tip_te_z": {
+   "v": -0.56,
+   "src": "Boeing DC-10 airport planning document p19, middle of the parked range",
+   "conf": "drawing",
+   "tol": 0.3
+  },
+  "flight_tip_rise_vs_drawing": {
+   "v": 0.9,
+   "src": "see flight_rise_at",
+   "conf": "measured-photo",
+   "tol": 0.4
+  }
+ },
+ "fin": {
+  "outline": {
+   "v": [
+    [
+     44.79,
+     6.06
+    ],
+    [
+     45.11,
+     6.11
+    ],
+    [
+     45.37,
+     6.29
+    ],
+    [
+     50.99,
+     12.07
+    ],
+    [
+     51.27,
+     12.28
+    ],
+    [
+     51.61,
+     12.41
+    ],
+    [
+     52.2,
+     12.475
+    ],
+    [
+     54.29,
+     12.475
+    ],
+    [
+     51.72,
+     6.62
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "[x,z]; LE straight from (45.37,6.29) to (50.99,12.07), small fillet at the foot, rounded front corner"
+  },
+  "root_le_x": {
+   "v": 45.14,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "the straight leading edge carried down to z 6.06; the fillet foot starts at 44.79"
+  },
+  "root_z": {
+   "v": 6.06,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "height": {
+   "v": 6.41,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "tip_chord": {
+   "v": 3.05,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "le_sweep_deg": {
+   "v": 44.2,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "rudder_hinge": {
+   "v": [
+    [
+     49.34,
+     6.64
+    ],
+    [
+     53.08,
+     12.475
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "rudder_second_hinge": {
+   "v": [
+    [
+     50.52,
+     6.64
+    ],
+    [
+     53.71,
+     12.475
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "rudder_split_z": {
+   "v": 9.22,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "upper and lower rudder"
+  },
+  "half_thickness_root": {
+   "v": 0.27,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "half_thickness_tip": {
+   "v": 0.12,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "shelf": {
+   "v": [
+    [
+     49.34,
+     6.64
+    ],
+    [
+     51.87,
+     6.61
+    ],
+    [
+     52.84,
+     6.55
+    ],
+    [
+     53.89,
+     6.46
+    ],
+    [
+     54.89,
+     6.35
+    ],
+    [
+     54.89,
+     4.87
+    ],
+    [
+     54.58,
+     4.87
+    ],
+    [
+     54.25,
+     4.97
+    ],
+    [
+     53.59,
+     5.13
+    ],
+    [
+     52.81,
+     5.29
+    ],
+    [
+     52.27,
+     5.37
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "[x,z] the fixed block between rudder and tail engine exhaust, its lower edge rides over the core cowl; square in side view, but in plan it tapers from half width 0.20 at x 52.75 to a thin rear edge at 54.88"
+  },
+  "le_bumps": {
+   "v": [
+    {
+     "x": 50.35,
+     "z": 11.7
+    },
+    {
+     "x": 50.95,
+     "z": 12.05
+    }
+   ],
+   "src": "1948, 0029, 0119 photos",
+   "conf": "measured-photo",
+   "tol": 0.15,
+   "note": "two small antenna noses on the leading edge just above and at the fin band, each 0.15 to 0.2 proud"
+  },
+  "free_area": {
+   "v": {
+    "coords": "[x,z] of the fin; the same points as [u,z] with u = fraction of the local chord from the leading edge",
+    "top_band": {
+     "z": [
+      11.4,
+      11.78
+     ],
+     "use": "recolor or reletter the existing white band"
+    },
+    "upper_panel": [
+     [
+      49.5,
+      10.2
+     ],
+     [
+      50.55,
+      11.3
+     ],
+     [
+      52.2,
+      11.3
+     ],
+     [
+      51.5,
+      10.2
+     ]
+    ],
+    "upper_panel_u": [
+     [
+      0.08,
+      10.2
+     ],
+     [
+      0.09,
+      11.3
+     ],
+     [
+      0.55,
+      11.3
+     ],
+     [
+      0.56,
+      10.2
+     ]
+    ],
+    "lower_panel": [
+     [
+      46.2,
+      6.8
+     ],
+     [
+      48.45,
+      9.1
+     ],
+     [
+      49.4,
+      9.1
+     ],
+     [
+      49.4,
+      8.3
+     ],
+     [
+      48.6,
+      8.3
+     ],
+     [
+      48.6,
+      7.6
+     ],
+     [
+      49.75,
+      7.6
+     ],
+     [
+      49.35,
+      6.8
+     ]
+    ],
+    "lower_panel_u": [
+     [
+      0.06,
+      6.8
+     ],
+     [
+      0.07,
+      9.1
+     ],
+     [
+      0.28,
+      9.1
+     ],
+     [
+      0.4,
+      8.3
+     ],
+     [
+      0.25,
+      8.3
+     ],
+     [
+      0.36,
+      7.6
+     ],
+     [
+      0.56,
+      7.6
+     ],
+     [
+      0.59,
+      6.8
+     ]
+    ],
+    "all_if_flag_amc_serial_move": [
+     [
+      46.2,
+      6.8
+     ],
+     [
+      50.55,
+      11.3
+     ],
+     [
+      52.2,
+      11.3
+     ],
+     [
+      49.35,
+      6.8
+     ]
+    ],
+    "keep_clear": {
+     "flag": {
+      "x": [
+       49.6,
+       50.85
+      ],
+      "z": [
+       9.44,
+       10.07
+      ]
+     },
+     "amc": {
+      "x": [
+       49.55,
+       50.4
+      ],
+      "z": [
+       8.6,
+       8.95
+      ]
+     },
+     "serial": {
+      "x": [
+       48.75,
+       49.85
+      ],
+      "z": [
+       7.8,
+       8.15
+      ]
+     },
+     "strip": [
+      [
+       50.98,
+       9.35
+      ],
+      [
+       49.95,
+       7.8
+      ]
+     ],
+     "le_bumps": [
+      [
+       50.35,
+       11.7
+      ],
+      [
+       50.95,
+       12.05
+      ]
+     ]
+    }
+   },
+   "src": "79-1948 and 87-0119 fits (2.9 to 5.1 px); fin edges from the drawing",
+   "conf": "measured-photo",
+   "tol": 0.1,
+   "note": "panels keep about 0.3 m off the leading edge and stay ahead of the rudder; the tail engine takes everything below z 6.1"
+  },
+  "tip_le_x": {
+   "v": 52.2,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "sharp corner would be at 51.43"
+  }
+ },
+ "tailplane": {
+  "span": {
+   "v": 21.69,
+   "src": "Boeing DC-10 airport planning document p15",
+   "conf": "drawing"
+  },
+  "le_line": {
+   "v": [
+    [
+     2.24,
+     43.98
+    ],
+    [
+     10.65,
+     50.92
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "[y,x]"
+  },
+  "te_line": {
+   "v": [
+    [
+     1.36,
+     50.98
+    ],
+    [
+     10.85,
+     54.13
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "tip_x": {
+   "v": [
+    51.35,
+    54.13
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "le_sweep_deg": {
+   "v": 39.5,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "z_root": {
+   "v": [
+    0.33,
+    0.9
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "z_tip": {
+   "v": [
+    2.17,
+    2.44
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "dihedral_deg": {
+   "v": 10.6,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "root_le_x": {
+   "v": 43.93,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "elevator_hinge": {
+   "v": [
+    [
+     1.4,
+     49.07
+    ],
+    [
+     10.85,
+     53.37
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "elevator_split_y": {
+   "v": 5.44,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "tip_le_x": {
+   "v": 51.35,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "tip_te_x": {
+   "v": 54.13,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "root_at_fuselage": {
+   "v": {
+    "y": 2.24,
+    "x_le": 43.98,
+    "z": [
+     0.33,
+     0.9
+    ]
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  }
+ },
+ "engine": {
+  "type": {
+   "v": "GE F103-GE-100 (CF6-50C2), 52,500 lb",
+   "src": "USAF fact sheet",
+   "conf": "published"
+  },
+  "y": {
+   "v": 8.18,
+   "src": "Boeing DC-10 airport planning document p15 (26 ft 10 in)",
+   "conf": "drawing",
+   "tol": 0.05,
+   "note": "CAD art 8.26"
+  },
+  "intake_lip_x": {
+   "v": 20.6,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "fan_cowl_end_x": {
+   "v": 24.9,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "core_end_x": {
+   "v": 27.6,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "plug_tip_x": {
+   "v": 28.05,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "length": {
+   "v": 7.45,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "axis_z": {
+   "v": -2.85,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "max_diameter": {
+   "v": 2.91,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "z -4.33 to -1.42"
+  },
+  "width": {
+   "v": [
+    6.91,
+    9.61
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "toe_in_deg": {
+   "v": 1.4,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "the cowl center runs from y 8.21 behind the lip to 8.31 at its rear end: nose toward the body"
+  },
+  "intake_highlight_diameter": {
+   "v": 2.02,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "inner circle of the front view, center z -2.83"
+  },
+  "fan_diameter": {
+   "v": 2.19,
+   "src": "CF6-50 86.4 in fan, GE figure (commonly published)",
+   "conf": "published",
+   "tol": 0.02,
+   "note": "larger than the lip circle, as on the real engine"
+  },
+  "side_profile": {
+   "v": [
+    {
+     "x": 0.1,
+     "z_top": 1.219,
+     "z_bot": -1.173
+    },
+    {
+     "x": 0.4,
+     "z_top": 1.308,
+     "z_bot": -1.309
+    },
+    {
+     "x": 0.9,
+     "z_top": 1.377,
+     "z_bot": -1.401
+    },
+    {
+     "x": 1.4,
+     "z_top": 1.413,
+     "z_bot": -1.449
+    },
+    {
+     "x": 1.9,
+     "z_top": 1.429,
+     "z_bot": -1.475
+    },
+    {
+     "x": 2.4,
+     "z_top": 1.426,
+     "z_bot": -1.469
+    },
+    {
+     "x": 2.9,
+     "z_top": 1.41,
+     "z_bot": -1.419
+    },
+    {
+     "x": 3.4,
+     "z_top": 1.378,
+     "z_bot": -1.329
+    },
+    {
+     "x": 3.9,
+     "z_top": 1.336,
+     "z_bot": -1.248
+    },
+    {
+     "x": 4.25,
+     "z_top": 1.292,
+     "z_bot": -1.206
+    }
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "x aft of the lip, z about the axis"
+  },
+  "core_profile": {
+   "v": [
+    {
+     "x": 4.4,
+     "z_top": 0.98,
+     "z_bot": -0.882
+    },
+    {
+     "x": 4.9,
+     "z_top": 0.921,
+     "z_bot": -0.838
+    },
+    {
+     "x": 5.4,
+     "z_top": 0.839,
+     "z_bot": -0.769
+    },
+    {
+     "x": 5.9,
+     "z_top": 0.734,
+     "z_bot": -0.681
+    },
+    {
+     "x": 6.4,
+     "z_top": 0.63,
+     "z_bot": -0.593
+    },
+    {
+     "x": 6.8,
+     "z_top": 0.498,
+     "z_bot": -0.474
+    }
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "gray cowl, then a bare-metal nozzle ring from x 27.0, brown plug"
+  },
+  "plug": {
+   "v": [
+    [
+     27.6,
+     0.45
+    ],
+    [
+     28.05,
+     0
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "[x, radius]"
+  },
+  "pylon_plan": {
+   "v": {
+    "x": [
+     21.8,
+     26.1
+    ],
+    "half_width": 0.28,
+    "y": 8.26
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "pylon_to_wing": {
+   "v": {
+    "x": [
+     21.85,
+     31.47
+    ],
+    "z": [
+     -2.37,
+     -1.15
+    ]
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "side chain 4"
+  },
+  "strake": {
+   "v": {
+    "count_per_nacelle": 2,
+    "x": [
+     21.0,
+     21.9
+    ],
+    "height": 0.3,
+    "clock_deg_from_top": [
+     -45,
+     45
+    ]
+   },
+   "src": "87-0118, 79-1951 photos",
+   "conf": "measured-photo",
+   "tol": 0.3,
+   "note": "one each side of every WING nacelle; none on engine 2"
+  },
+  "ground_clearance": {
+   "v": [
+    0.86,
+    1.09
+   ],
+   "src": "Boeing DC-10 airport planning document p19",
+   "conf": "drawing"
+  },
+  "intake_top_lip_x": {
+   "v": 20.6,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "intake_bottom_lip_x": {
+   "v": 20.6,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "exit_x": {
+   "v": 27.6,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "height": {
+   "v": 2.91,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "exit_diameter": {
+   "v": 0.91,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "nozzle end, z -3.31 to -2.40"
+  },
+  "intake_throat_diameter": {
+   "v": null,
+   "src": "not found",
+   "conf": "estimated",
+   "note": "not measured; a little under the 2.02 lip circle is usual"
+  },
+  "spinner_diameter": {
+   "v": null,
+   "src": "not found",
+   "conf": "estimated",
+   "note": "not measured; see top_front_receptacle.jpg"
+  }
+ },
+ "engine2": {
+  "lip_x": {
+   "v": 41.72,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "lip leans: top 41.80, bottom 41.80"
+  },
+  "inlet_center_z": {
+   "v": 4.82,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "inlet_inner_diameter": {
+   "v": 2.16,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "outer_z": {
+   "v": [
+    3.3,
+    6.12
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "half_width": {
+   "v": 1.4,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "profile": {
+   "v": [
+    {
+     "x": 41.8,
+     "z_top": 6.002,
+     "z_bot": 3.497,
+     "half_width": 1.25
+    },
+    {
+     "x": 42.2,
+     "z_top": 6.095,
+     "z_bot": 3.346,
+     "half_width": 1.367
+    },
+    {
+     "x": 42.8,
+     "z_top": 6.12,
+     "z_bot": 3.26,
+     "half_width": 1.4
+    },
+    {
+     "x": 44,
+     "z_top": 6.087,
+     "z_bot": 3.193,
+     "half_width": 1.404
+    },
+    {
+     "x": 46,
+     "z_top": 6.015,
+     "z_bot": 3.1,
+     "half_width": 1.404
+    },
+    {
+     "x": 48,
+     "z_top": 5.942,
+     "z_bot": 3.009,
+     "half_width": 1.404
+    },
+    {
+     "x": 50,
+     "z_top": 5.87,
+     "z_bot": 2.968,
+     "half_width": 1.404
+    },
+    {
+     "x": 51,
+     "z_top": 5.807,
+     "z_bot": 3.068,
+     "half_width": 1.361
+    }
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "fan_cowl_end_x": {
+   "v": 52.25,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "the exit plane leans: 52.35 at the bottom, 52.54 at the top"
+  },
+  "core": {
+   "v": [
+    [
+     52.52,
+     0.92
+    ],
+    [
+     54.0,
+     0.68
+    ],
+    [
+     54.88,
+     0.47
+    ]
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "[x, radius] about the axis"
+  },
+  "exhaust_axis_z": {
+   "v": [
+    4.42,
+    4.31
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "the duct slopes down: axis 4.82 at the lip, 4.42 at x 53, 4.31 at the plug tip"
+  },
+  "plug_tip": {
+   "v": [
+    55.38,
+    4.31
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "support_pylon": {
+   "v": {
+    "x": [
+     43.2,
+     50.3
+    ],
+    "z": [
+     2.4,
+     3.2
+    ],
+    "half_width": 0.29
+   },
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing",
+   "note": "gap between tail engine and body: daylight shows ahead of x 43.2 and behind 50.6. A thin blade; half width from the front view"
+  },
+  "lip": "bare metal, about 0.45 deep"
+ },
+ "nose_gear": {
+  "x": {
+   "v": 8.5,
+   "src": "Boeing DC-10 airport planning document p15",
+   "conf": "drawing"
+  },
+  "wheel_spacing": {
+   "v": 0.64,
+   "src": "Boeing DC-10 airport planning document p147",
+   "conf": "drawing"
+  },
+  "tire": {
+   "v": [
+    1.016,
+    0.394
+   ],
+   "src": "40x15.5-16, Boeing DC-10 airport planning document p147",
+   "conf": "drawing",
+   "note": "diameter, width"
+  },
+  "axle_z": {
+   "v": -4.87,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "retracts": {
+   "v": "forward",
+   "src": "KC-10/DC-10 photos: open bay and doors ahead of and beside the leg",
+   "conf": "estimated"
+  },
+  "doors": {
+   "v": "two pairs; the small rear pair stays open and carries the last four of the serial (0119)",
+   "src": "87-0119 photos",
+   "conf": "measured-photo"
+  }
+ },
+ "main_gear": {
+  "x": {
+   "v": 30.57,
+   "src": "Boeing DC-10 airport planning document wheelbase 22.07",
+   "conf": "drawing",
+   "tol": 0.03
+  },
+  "y": {
+   "v": 5.335,
+   "src": "Boeing DC-10 airport planning document track 10.67",
+   "conf": "drawing"
+  },
+  "axle_spacing": {
+   "v": 1.63,
+   "src": "Boeing DC-10 airport planning document p147",
+   "conf": "drawing"
+  },
+  "axles_x": {
+   "v": [
+    29.75,
+    31.38
+   ],
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "wheel_spacing": {
+   "v": 1.37,
+   "src": "Boeing DC-10 airport planning document p147",
+   "conf": "drawing"
+  },
+  "tire": {
+   "v": [
+    1.32,
+    0.52
+   ],
+   "src": "52x20.5-23, Boeing DC-10 airport planning document",
+   "conf": "drawing"
+  },
+  "axle_z": {
+   "v": -4.6,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "retracts": {
+   "v": "inward, sideways into the belly",
+   "src": "DC-10 type; leg door on the outer side in photos",
+   "conf": "estimated"
+  },
+  "bogie_tilt_air_deg": {
+   "v": 0,
+   "src": "79-1948 takeoff, 2.9 px",
+   "conf": "measured-photo",
+   "tol": 3,
+   "note": "both axles in line with the body just after liftoff"
+  },
+  "doors": "one large gray slab door fixed to the outer side of the leg, plus the wheel door at the belly (closed when down)"
+ },
+ "center_gear": {
+  "x": {
+   "v": 31.33,
+   "src": "Boeing DC-10 airport planning document p147 (0.76 aft of the wing gear)",
+   "conf": "drawing"
+  },
+  "y": 0,
+  "wheel_spacing": {
+   "v": 0.95,
+   "src": "Boeing DC-10 airport planning document p147",
+   "conf": "drawing"
+  },
+  "tire": {
+   "v": [
+    1.32,
+    0.52
+   ],
+   "src": "Boeing DC-10 airport planning document",
+   "conf": "drawing"
+  },
+  "axle_z": {
+   "v": -4.6,
+   "src": "Boeing DC-10-30 CAD 3-view",
+   "conf": "drawing"
+  },
+  "retracts": {
+   "v": "forward",
+   "src": "DC-10-30 type; no source found",
+   "conf": "estimated"
+  },
+  "legs": "one strut with a V of two side braces, seen from the front"
+ },
+ "hose": {
+  "exit": {
+   "v": {
+    "x": 44.1,
+    "y": -1.0,
+    "z": -1.65
+   },
+   "src": "x, y: 1997 rear-right (44.4,-0.93,-1.73), 2012 ramp (43.8,-0.95,-1.91), N110KC (43.9,-1.5,-1.5), 380th AEW (43.6,-1.5,-1.5); z: the hose lines of ten side-on photos carried forward to x 44.1 give -1.63, scatter 0.10",
+   "conf": "measured-photo",
+   "tol": 0.25,
+   "note": "STARBOARD side of the boom, level with the boom pivot; y is the weakest: -0.9 to -1.5"
+  },
+  "exit_hole": {
+   "v": {
+    "diameter": 0.55,
+    "stowed_ring_diameter": 0.35,
+    "panel_x": [
+     43.65,
+     44.7
+    ],
+    "panel_y": [
+     -0.5,
+     -1.35
+    ]
+   },
+   "src": "RIAT 2010, 2012 ramp, 1997",
+   "conf": "measured-photo",
+   "tol": 0.1,
+   "note": "a round tunnel mouth facing aft in a square panel; a short bare-metal COLLAR stands proud of the skin, most at its lower edge; the folded basket fills about 0.7 of it; no door"
+  },
+  "trail_max": {
+   "v": 22.2,
+   "src": "free-trail photo 1985: 20.1 visible + 1.4 to the mouth + 0.7 coupling and basket",
+   "conf": "measured-photo",
+   "tol": 0.6,
+   "note": "mouth to basket rim along the hose; press figure 80 ft = 24.4 probably counts the hose still on the drum"
+  },
+  "drogue_from_exit_aft": {
+   "v": 21.7,
+   "src": "free-trail photo 1985",
+   "conf": "measured-photo",
+   "tol": 0.4
+  },
+  "drogue_from_exit_down": {
+   "v": 3.93,
+   "src": "free-trail photo 1985",
+   "conf": "measured-photo",
+   "tol": 0.3,
+   "note": "one photo, basket empty, speed unknown"
+  },
+  "curve": {
+   "v": [
+    [
+     0,
+     0
+    ],
+    [
+     1.31,
+     0.16
+    ],
+    [
+     3.57,
+     0.7
+    ],
+    [
+     8.43,
+     1.75
+    ],
+    [
+     13.2,
+     2.83
+    ],
+    [
+     17.89,
+     3.56
+    ],
+    [
+     21.06,
+     3.92
+    ],
+    [
+     21.74,
+     3.93
+    ]
+   ],
+   "src": "free-trail photo 1985 (2.5 px)",
+   "conf": "measured-photo",
+   "tol": 0.2,
+   "note": "[aft,down] from the exit; nearly straight 12 deg, level at the basket"
+  },
+  "contact_positions": {
+   "v": [
+    {
+     "photo": "hose_side_f18_2006",
+     "aft": 16.35,
+     "down": 2.92,
+     "length": 15.1
+    },
+    {
+     "photo": "hose_side_f18_2009",
+     "aft": 17.4,
+     "down": 3.49,
+     "length": 15.6
+    },
+    {
+     "photo": "hose_side_f18_2008",
+     "aft": 16.0,
+     "down": 3.13,
+     "length": 13.5
+    },
+    {
+     "photo": "hose_side_f18_1996",
+     "aft": 16.2,
+     "down": 2.96,
+     "length": 13.9
+    },
+    {
+     "photo": "hose_side_f18_2007",
+     "aft": 15.4,
+     "down": 4.54,
+     "length": 13.5
+    },
+    {
+     "photo": "hose_side_flickr_navy",
+     "aft": 18.3,
+     "down": 2.62,
+     "length": 16.3
+    },
+    {
+     "photo": "hose_side_a4m_1982",
+     "aft": 17.7,
+     "down": 2.26,
+     "length": 16.3
+    },
+    {
+     "photo": "hose_side_f18_2009b",
+     "aft": 16.9,
+     "down": 4.43,
+     "length": 14.1
+    },
+    {
+     "photo": "hose_side_f14_1992",
+     "aft": 17.6,
+     "down": 4.24,
+     "length": 15.0
+    }
+   ],
+   "src": "hose fits (10 side-on photos, 1.7 to 3.9 px rms)",
+   "conf": "measured-photo",
+   "tol": 0.4,
+   "note": "basket rim from the exit; length = visible hose behind the boom to the coupling"
+  },
+  "refueling_range": {
+   "v": [
+    15.4,
+    18.3
+   ],
+   "src": "hose fits (10 side-on photos, 1.7 to 3.9 px rms)",
+   "conf": "measured-photo",
+   "tol": 0.4,
+   "note": "basket distance aft of the exit in nine contacts: 3.4 to 6.3 m pushed in from full trail"
+  },
+  "white_bands": {
+   "v": [
+    {
+     "at": 0.4,
+     "w": 0.08
+    },
+    {
+     "at": 1.2,
+     "w": 0.08
+    },
+    {
+     "at": 2.85,
+     "w": 0.3
+    },
+    {
+     "at": 5.95,
+     "w": 0.3
+    },
+    {
+     "at": 9.05,
+     "w": 0.57
+    },
+    {
+     "at": 10.6,
+     "w": 0.3
+    },
+    {
+     "at": 12.1,
+     "w": 0.3
+    },
+    {
+     "at": 13.6,
+     "w": 0.62
+    },
+    {
+     "at": 15.2,
+     "w": 0.3
+    },
+    {
+     "at": 16.8,
+     "w": 0.33
+    }
+   ],
+   "src": "hose fits (10 side-on photos, 1.7 to 3.9 px rms)",
+   "conf": "measured-photo",
+   "tol": 0.15,
+   "note": "at = middle of the band, meters ahead of the coupling front end; close to 10, 20, 30, 35, 40, 45, 50, 55 ft; the 30 and 45 ft bands are double width. Ahead of 17 m plain black. First two are thin and only seen close up"
+  },
+  "colors": "black rubber, white bands slightly cream; a thin red stripe along the hose in some photos",
+  "hose_diameter": {
+   "v": 0.085,
+   "src": "ratio to the basket in three boom-window photos",
+   "conf": "measured-photo",
+   "tol": 0.015
+  },
+  "drogue_diameter": {
+   "v": 0.66,
+   "src": "hose fits (10 side-on photos, 1.7 to 3.9 px rms): 0.60 to 0.78, median 0.67",
+   "conf": "measured-photo",
+   "tol": 0.06
+  },
+  "drogue_length": {
+   "v": 0.8,
+   "src": "hose fits (10 side-on photos, 1.7 to 3.9 px rms): coupling front to rim 0.68 to 0.98",
+   "conf": "measured-photo",
+   "tol": 0.1
+  },
+  "coupling_diameter": {
+   "v": 0.27,
+   "src": "0.40 of the basket diameter, 3 close-ups",
+   "conf": "measured-photo",
+   "tol": 0.03,
+   "note": "white dome, bare scratches, small dark hole at the lower side"
+  },
+  "coupling_length": {
+   "v": 0.3,
+   "src": "side-on photos",
+   "conf": "measured-photo",
+   "tol": 0.08
+  },
+  "ferrule": {
+   "v": {
+    "diameter": 0.1,
+    "length": 0.25
+   },
+   "src": "close-ups",
+   "conf": "measured-photo",
+   "tol": 0.04,
+   "note": "ribbed tan-gray metal sleeve between hose and white dome, blue ring at its foot"
+  },
+  "ribs": {
+   "v": 38,
+   "src": "polar unwrap of 3 photos: 38 to 40",
+   "conf": "measured-photo",
+   "tol": 2,
+   "note": "thin bright steel rods, two wire rings and a net between them"
+  },
+  "canopy": {
+   "v": {
+    "width": 0.06,
+    "color": "light gray-beige fabric"
+   },
+   "src": "close-ups",
+   "conf": "measured-photo",
+   "tol": 0.02,
+   "note": "a ring of short fabric cells at the rim, wavy; every few cells one is open"
+  },
+  "type": {
+   "v": "steel-rib paradrogue, coupling type not found (MA-3/MA-4 class)",
+   "src": "photos; no document found",
+   "conf": "estimated"
+  },
+  "flow_gpm": {
+   "v": 470,
+   "src": "USAF fact sheet",
+   "conf": "published",
+   "note": "other sites say 600"
+  },
+  "speed_kt": {
+   "v": {
+    "min": 200
+   },
+   "src": "a public KC-10 pilot question set",
+   "conf": "published",
+   "note": "KIAS, sea level to 20,000 ft; maximum not found"
+  },
+  "collar": {
+   "v": {
+    "diameter": 0.1,
+    "length": 0.25
+   },
+   "src": "close-ups",
+   "conf": "measured-photo",
+   "tol": 0.04,
+   "note": "ribbed tan-gray metal sleeve between hose and white dome, blue ring at its foot"
+  }
+ },
+ "cds": {
+  "hose_exit": {
+   "v": {
+    "x": 44.1,
+    "y": -1.0,
+    "z": -1.65
+   },
+   "src": "see hose.exit",
+   "conf": "measured-photo",
+   "tol": 0.25
+  },
+  "basket_trailed": {
+   "v": {
+    "x": 65.85,
+    "y": -1.0,
+    "z": -5.6
+   },
+   "src": "free-trail photo 1985",
+   "conf": "measured-photo",
+   "tol": 0.4,
+   "note": "y assumed equal to the exit"
+  },
+  "basket_contact": {
+   "v": {
+    "x": [
+     59.5,
+     62.4
+    ],
+    "z": [
+     -3.9,
+     -6.2
+    ]
+   },
+   "src": "hose fits (10 side-on photos, 1.7 to 3.9 px rms)",
+   "conf": "measured-photo",
+   "tol": 0.4
+  },
+  "drogue_diameter": {
+   "v": 0.66,
+   "src": "hose fits (10 side-on photos, 1.7 to 3.9 px rms)",
+   "conf": "measured-photo",
+   "tol": 0.06
+  },
+  "recess_x": {
+   "v": [
+    43.65,
+    44.7
+   ],
+   "src": "1997 photo",
+   "conf": "measured-photo",
+   "tol": 0.3
+  },
+  "note": "no door: the folded basket sits in the tunnel, its rib ring visible from behind"
+ },
+ "boom": {
+  "pivot": {
+   "v": {
+    "x": 44.35,
+    "y": 0,
+    "z": -2.25
+   },
+   "src": "6 side fits: 44.24 to 44.40",
+   "conf": "measured-photo",
+   "tol": 0.1
+  },
+  "pivot_fairing": {
+   "v": {
+    "x": [
+     43.4,
+     45.2
+    ],
+    "z_bottom": -2.35,
+    "half_width": 0.4
+   },
+   "src": "6 side fits; ramp photos",
+   "conf": "measured-photo",
+   "tol": 0.1
+  },
+  "tail_end": {
+   "v": {
+    "x": 55.5,
+    "z": [
+     0.62,
+     1.05
+    ]
+   },
+   "src": "6 side fits: x 55.3 to 55.6",
+   "conf": "measured-photo",
+   "tol": 0.12
+  },
+  "stowed_angle_deg": {
+   "v": 14.5,
+   "src": "6 side fits",
+   "conf": "measured-photo",
+   "tol": 0.7,
+   "note": "nose down, tail up"
+  },
+  "length": {
+   "v": 11.6,
+   "src": "pivot to end",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "bottom": {
+   "v": [
+    [
+     45.4,
+     -2.05
+    ],
+    [
+     48.0,
+     -1.28
+    ],
+    [
+     50.2,
+     -0.7
+    ],
+    [
+     52.0,
+     -0.14
+    ],
+    [
+     53.5,
+     0.05
+    ],
+    [
+     55.4,
+     0.62
+    ]
+   ],
+   "src": "6 side fits",
+   "conf": "measured-photo",
+   "tol": 0.12,
+   "note": "[x,z]"
+  },
+  "top": {
+   "v": [
+    [
+     45.4,
+     -1.7
+    ],
+    [
+     48.0,
+     -0.86
+    ],
+    [
+     49.4,
+     -0.32
+    ],
+    [
+     50.1,
+     -0.25
+    ],
+    [
+     52.1,
+     0.45
+    ],
+    [
+     53.6,
+     0.95
+    ],
+    [
+     55.5,
+     1.08
+    ]
+   ],
+   "src": "2 side fits",
+   "conf": "measured-photo",
+   "tol": 0.12
+  },
+  "width": {
+   "v": [
+    [
+     45.4,
+     0.42
+    ],
+    [
+     50,
+     0.45
+    ],
+    [
+     52.5,
+     0.55
+    ],
+    [
+     55.5,
+     0.45
+    ]
+   ],
+   "src": "ramp rear photos",
+   "conf": "measured-photo",
+   "tol": 0.1,
+   "note": "[x, full width]; aft shell is a six-sided box"
+  },
+  "fins": {
+   "v": {
+    "x_bottom": [
+     52.35,
+     53.3
+    ],
+    "x_top": [
+     52.45,
+     52.85
+    ],
+    "z": [
+     0.4,
+     1.5
+    ],
+    "y": 1.1,
+    "y_top": 0.82,
+    "y_bottom": 1.4,
+    "cant_deg": 28,
+    "thickness": 0.12
+   },
+   "src": "x, z: 3 side fits; cant: ramp_rear_left_2012 (31 and 25 deg) and ramp_rear_right_2012 (25 and 33 deg), the camera slant averages out",
+   "conf": "measured-photo",
+   "tol": 0.15,
+   "note": "two flat panels that LEAN IN AT THE TOP (28 +-8 deg), taller above the elevator than below, swept front; a rounded pod where each meets the elevator"
+  },
+  "elevator": {
+   "v": {
+    "x": [
+     52.3,
+     53.3
+    ],
+    "z": 0.72,
+    "z_root": 0.6,
+    "z_tip": 0.86,
+    "half_span": 1.13,
+    "dihedral_deg": 13
+   },
+   "src": "side fits; slope from ramp_rear_left_2012 and ramp_rear_right_2012",
+   "conf": "measured-photo",
+   "tol": 0.15,
+   "note": "two halves rising outboard (13 +-5 deg) from the boom to the fins; no ruddervators"
+  },
+  "end": "open square box with black rim, nozzle inside, small wire antenna on top",
+  "colors": {
+   "v": "body gray outside; the INNER fin faces and the elevator black; elevator carries the wing name in small light letters on some aircraft",
+   "src": "2008, 2012, 2018 photos",
+   "conf": "measured-photo"
+  },
+  "fairing_start": {
+   "v": {
+    "x": 43.4,
+    "z": -2.1
+   },
+   "src": "6 side fits",
+   "conf": "measured-photo",
+   "tol": 0.15
+  },
+  "hinge": {
+   "v": {
+    "x": 44.35,
+    "y": 0,
+    "z": -2.25
+   },
+   "src": "6 side fits: 44.24 to 44.40",
+   "conf": "measured-photo",
+   "tol": 0.1
+  },
+  "shell_length": {
+   "v": 11.6,
+   "src": "pivot to end",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "shell_diameter": {
+   "v": 0.45,
+   "src": "side fits, front half; .65 at the box",
+   "conf": "measured-photo",
+   "tol": 0.06
+  },
+  "ruddervators": {
+   "v": "none: H tail, see boom.fins and boom.elevator",
+   "src": "photos",
+   "conf": "measured-photo"
+  }
+ },
+ "lights": {
+  "pilot_director": {
+   "v": {
+    "x": [
+     15.8,
+     22.3
+    ],
+    "y": [
+     1.0,
+     -1.0
+    ],
+    "z": -2.85,
+    "width": 0.3
+   },
+   "src": "N110KC and 380th AEW belly fits",
+   "conf": "measured-photo",
+   "tol": 0.4,
+   "note": "two long narrow black slots, dark when off; lamp letters not readable in any free photo"
+  },
+  "keel_stripe": {
+   "v": {
+    "x": [
+     22.3,
+     40.4
+    ],
+    "y": 0,
+    "z": -3.01,
+    "width": 0.22,
+    "color": [
+     232,
+     150,
+     30
+    ]
+   },
+   "src": "N110KC and 380th AEW belly fits",
+   "conf": "measured-photo",
+   "tol": 0.4,
+   "note": "yellow-orange, runs onto the boom operator tub"
+  },
+  "stripe_lamps": {
+   "v": {
+    "x": [
+     21.6,
+     22.0
+    ],
+    "y": 0,
+    "what": "two white discs just ahead of the stripe"
+   },
+   "src": "belly photos",
+   "conf": "measured-photo",
+   "tol": 0.4
+  },
+  "formation_strips": {
+   "v": [
+    {
+     "x": [
+      7.65,
+      9.45
+     ],
+     "z": 0.55
+    },
+    {
+     "x": [
+      34.87,
+      36.6
+     ],
+     "z": 0.68
+    },
+    {
+     "kind": "fin",
+     "line": [
+      [
+       50.98,
+       9.35
+      ],
+      [
+       49.95,
+       7.8
+      ]
+     ],
+     "width": 0.16
+    }
+   ],
+   "src": "1948, 0119 fits",
+   "conf": "measured-photo",
+   "tol": 0.06,
+   "note": "cream-white, height 0.18, both sides"
+  },
+  "hose_station": {
+   "v": "red / amber / green signal lamps beside the tunnel",
+   "src": "NATO ATP-3.3.4.2 (rearward signal lights, general)",
+   "conf": "estimated",
+   "note": "NOT seen in a photo: the lamps, their place and size are a gap"
+  },
+  "landing_wing_root": {
+   "v": {
+    "x": 21.3,
+    "y": 2.95,
+    "z": -1.0
+   },
+   "src": "87-0119, 86-0037",
+   "conf": "measured-photo",
+   "tol": 0.4
+  },
+  "nose_side_lamp": {
+   "v": {
+    "x": 6.14,
+    "y": 2.3,
+    "z": -1.36
+   },
+   "src": "1948",
+   "conf": "measured-photo",
+   "tol": 0.1
+  },
+  "beacon_crown": {
+   "v": {
+    "x": 24.4,
+    "z": 3.05
+   },
+   "src": "79-1951",
+   "conf": "measured-photo",
+   "tol": 0.5
+  },
+  "beacon_belly": {
+   "v": {
+    "x": 18.0,
+    "z": -3.05
+   },
+   "src": "79-1951 side, by eye",
+   "conf": "estimated",
+   "tol": 1.0
+  },
+  "underbody_floods": {
+   "v": null,
+   "src": "not found",
+   "conf": "estimated",
+   "note": "they exist (receivers are lit at night) but none could be located"
+  },
+  "nav_strobe": {
+   "v": {
+    "wing_tip_front_corner": [
+     38.94,
+     25.21
+    ]
+   },
+   "src": "photos: bare corner piece at the tip",
+   "conf": "estimated",
+   "tol": 0.3,
+   "note": "red left, green right; tail light not located"
+  }
+ },
+ "markings_87_0119": {
+  "aircraft": "87-0119, 60th AMW / 349th AMW, Travis AFB; left side numbers measured on 79-1948 in the same scheme",
+  "us_air_force": {
+   "v": {
+    "x": [
+     5.85,
+     9.55
+    ],
+    "z": [
+     0.62,
+     1.02
+    ]
+   },
+   "src": "1948 takeoff 2.9 px, 0119 5.1 px",
+   "conf": "measured-photo",
+   "tol": 0.08,
+   "note": "both sides, between doors 1 and 2"
+  },
+  "badges": {
+   "v": [
+    {
+     "x": 6.15,
+     "z": 0.05
+    },
+    {
+     "x": 7.1,
+     "z": 0.08
+    }
+   ],
+   "src": "same",
+   "conf": "measured-photo",
+   "tol": 0.08,
+   "note": "outline shields 0.80 wide, 0.85 high; AMC forward and AFRC aft on the left (order mirrored on the right)"
+  },
+  "wing_names": {
+   "v": {
+    "x": [
+     2.4,
+     3.9
+    ],
+    "z_lines": [
+     -1.28,
+     -1.65
+    ],
+    "height": 0.28,
+    "text": [
+     "60TH AMW",
+     "349TH AMW"
+    ]
+   },
+   "src": "same",
+   "conf": "measured-photo",
+   "tol": 0.12
+  },
+  "crew_chief_box": {
+   "v": {
+    "x": [
+     5.67,
+     6.6
+    ],
+    "z": [
+     -0.7,
+     -0.42
+    ]
+   },
+   "src": "1948 left",
+   "conf": "measured-photo",
+   "tol": 0.08,
+   "note": "left side only"
+  },
+  "star_fuselage": {
+   "v": {
+    "x": 38.45,
+    "z": 0.67,
+    "width": 1.6,
+    "disc": 0.85
+   },
+   "src": "same",
+   "conf": "measured-photo",
+   "tol": 0.08,
+   "note": "low-visibility dark outline, both sides"
+  },
+  "star_wing": {
+   "v": "outline star on the LEFT wing top near the tip (y about 22.5) and under the RIGHT wing",
+   "src": "79-1951 top, 85-0027 below",
+   "conf": "measured-photo"
+  },
+  "fin_band": {
+   "v": {
+    "z": [
+     11.4,
+     11.78
+    ],
+    "text": "TRAVIS",
+    "color": "white, thin black edges, black italic text; three black chevrons at the front, brown bear at the rear"
+   },
+   "src": "same",
+   "conf": "measured-photo",
+   "tol": 0.08
+  },
+  "fin_flag": {
+   "v": {
+    "x": [
+     49.6,
+     50.85
+    ],
+    "z": [
+     9.44,
+     10.07
+    ]
+   },
+   "src": "same",
+   "conf": "measured-photo",
+   "tol": 0.06,
+   "note": "canton forward on both sides"
+  },
+  "fin_amc": {
+   "v": {
+    "x": [
+     49.55,
+     50.4
+    ],
+    "z": [
+     8.62,
+     8.95
+    ]
+   },
+   "src": "same",
+   "conf": "measured-photo",
+   "tol": 0.06
+  },
+  "fin_serial": {
+   "v": {
+    "x": [
+     48.75,
+     49.85
+    ],
+    "z": [
+     7.83,
+     8.15
+    ],
+    "text": "70119"
+   },
+   "src": "same",
+   "conf": "measured-photo",
+   "tol": 0.06
+  },
+  "door_number": "0119 on the nose gear door",
+  "black_hatch": {
+   "v": {
+    "x": 18.1,
+    "z": -1.0,
+    "w": 0.35,
+    "h": 0.45
+   },
+   "src": "1948 left",
+   "conf": "measured-photo",
+   "tol": 0.1,
+   "note": "open vent, left side"
+  },
+  "wing_red_lines": "thin red line across the wing underside ahead of the ailerons (87-0121, 79-1951)"
+ },
+ "pod": {
+  "type": {
+   "v": "Flight Refuelling Mk 32B (WARP), 20 aircraft",
+   "src": "ATP-3.3.4.2; fact sheet",
+   "conf": "published"
+  },
+  "y": {
+   "v": 20,
+   "src": "87-0119 right side ray at wing height",
+   "conf": "estimated",
+   "tol": 1.0
+  },
+  "x": {
+   "v": [
+    35.8,
+    40.5
+   ],
+   "src": "same, if y is 20",
+   "conf": "estimated",
+   "tol": 1.3
+  },
+  "length": {
+   "v": 4.7,
+   "src": "same",
+   "conf": "measured-photo",
+   "tol": 0.3
+  },
+  "axis_z": {
+   "v": -1.9,
+   "src": "same, parked",
+   "conf": "measured-photo",
+   "tol": 0.2
+  },
+  "note": "not on this model"
+ },
+ "colors": {
+  "note": "sRGB judged from photos, NOT a paint standard",
+  "body": {
+   "v": [
+    128,
+    136,
+    142
+   ],
+   "src": "judged from photos",
+   "conf": "estimated"
+  },
+  "fs_number": {
+   "v": "FS 36173",
+   "src": "commonly given for AMC gray; no document for the KC-10",
+   "conf": "estimated"
+  },
+  "markings": {
+   "v": [
+    45,
+    47,
+    50
+   ],
+   "src": "photos",
+   "conf": "estimated"
+  },
+  "bare_metal": {
+   "v": [
+    200,
+    203,
+    206
+   ],
+   "src": "intake lips",
+   "conf": "estimated"
+  },
+  "nozzle": {
+   "v": [
+    92,
+    78,
+    68
+   ],
+   "src": "photos",
+   "conf": "estimated"
+  },
+  "nose_cap": {
+   "v": [
+    35,
+    34,
+    34
+   ],
+   "src": "photos",
+   "conf": "estimated"
+  },
+  "keel_stripe": {
+   "v": [
+    232,
+    150,
+    30
+   ],
+   "src": "photos",
+   "conf": "estimated"
+  },
+  "hose": {
+   "v": [
+    28,
+    28,
+    30
+   ],
+   "src": "photos",
+   "conf": "estimated"
+  },
+  "hose_band": {
+   "v": [
+    222,
+    216,
+    200
+   ],
+   "src": "photos",
+   "conf": "estimated"
+  },
+  "basket": {
+   "v": [
+    190,
+    186,
+    172
+   ],
+   "src": "photos",
+   "conf": "estimated"
+  },
+  "radome": {
+   "v": [
+    128,
+    136,
+    142
+   ],
+   "src": "photos: same gray as the body behind the black cap",
+   "conf": "estimated"
+  }
+ }
+}

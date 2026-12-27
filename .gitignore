@@ -1,0 +1,16 @@
+# build outputs and downloads
+/out/
+__pycache__/
+*.pyc
+*.log
+*.edm
+*.dds
+*.blend
+*.blend1
+*.ozp
+*.zip
+*.ttf
+*.otf
+ref/img/
+ref/docs/
+ref/ortho_vectors.json

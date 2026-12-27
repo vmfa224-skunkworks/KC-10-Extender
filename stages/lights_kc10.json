@@ -1,0 +1,131 @@
+[
+ {
+  "name": "kc10_fl_red",
+  "pos": [
+   -10.1623,
+   25.1177,
+   0.6205
+  ],
+  "color": "red",
+  "yaw": 55,
+  "size": 0.8,
+  "luminance": 50,
+  "cone": [
+   45,
+   62
+  ],
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "kc10_fl_green",
+  "pos": [
+   -10.1623,
+   -25.1177,
+   0.6205
+  ],
+  "color": "green",
+  "yaw": -55,
+  "size": 0.8,
+  "luminance": 50,
+  "cone": [
+   45,
+   62
+  ],
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "kc10_fl_rear_l",
+  "pos": [
+   -12.9751,
+   24.95,
+   0.8382
+  ],
+  "size": 0.9,
+  "color": "white",
+  "luminance": 50,
+  "yaw": 180,
+  "cone": [
+   55,
+   72
+  ],
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "kc10_fl_rear_r",
+  "pos": [
+   -12.9751,
+   -24.95,
+   0.8382
+  ],
+  "size": 0.9,
+  "color": "white",
+  "luminance": 50,
+  "yaw": 180,
+  "cone": [
+   55,
+   72
+  ],
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "kc10_fl_white",
+  "pos": [
+   -22.6892,
+   0.0,
+   1.9502
+  ],
+  "size": 0.75,
+  "color": "white",
+  "luminance": 50,
+  "yaw": 180,
+  "cone": [
+   55,
+   72
+  ],
+  "minpx": 4.6,
+  "maxdist": 10000
+ },
+ {
+  "name": "kc10_fl_strobe_fin",
+  "pos": [
+   -23.55,
+   0.0,
+   12.57
+  ],
+  "color": "white",
+  "size": 1.96,
+  "luminance": 50,
+  "minpx": 5.0,
+  "maxdist": 10000
+ },
+ {
+  "name": "kc10_fl_beacon_belly",
+  "pos": [
+   10.8,
+   0.0,
+   -3.1799
+  ],
+  "color": "red",
+  "size": 1.54,
+  "luminance": 50,
+  "minpx": 5.0,
+  "maxdist": 10000
+ },
+ {
+  "name": "kc10_fl_beacon_top",
+  "pos": [
+   4.4,
+   0.0,
+   3.1979
+  ],
+  "color": "red",
+  "size": 1.54,
+  "luminance": 50,
+  "minpx": 5.0,
+  "maxdist": 10000
+ }
+]

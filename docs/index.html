@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!-- VMFA-224 Skunkworks, coffeeware: see LICENSE -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>KC-10A Extender for DCS World</title>
+<meta name="description" content="A free, open source AI tanker for DCS World, with a centerline hose or a centerline boom.">
+<link rel="icon" href="data:,">
+<style>
+:root { color-scheme: dark; --bg: #11161c; --panel: #1a2129; --line: #2d3742; --text: #dde4ea; --soft: #a3b0bc; --link: #8ec5f5; --go: #e8792f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+main, header, footer { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 40px; }
+h1 { font-size: clamp(2rem, 6vw, 3.1rem); line-height: 1.1; margin: 0 0 10px; letter-spacing: -0.02em; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 52px 0 12px; }
+h3 { font-size: 1.05rem; margin: 26px 0 6px; }
+p { margin: 0 0 14px; max-width: 70ch; }
+a { color: var(--link); }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+img { display: block; width: 100%; height: auto; border-radius: 8px; }
+code { font: 0.9em ui-monospace, Consolas, Menlo, monospace; background: #232c36; padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+ul, ol { margin: 0 0 14px; padding-left: 1.3em; max-width: 70ch; }
+li { margin: 6px 0; }
+.lead { font-size: 1.15rem; color: var(--soft); margin-bottom: 24px; }
+header img { aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 70%; }
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin: 26px 0 0; }
+.button { display: inline-block; background: var(--go); color: #16100b; font-weight: 700; font-size: 1.2rem; padding: 14px 28px; border-radius: 8px; text-decoration: none; }
+.button:hover { background: #f59050; }
+.get span { color: var(--soft); }
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 18px; }
+.gallery figure:last-child:nth-child(odd) { grid-column: 1 / -1; }
+figure { margin: 0; }
+figcaption { color: var(--soft); font-size: 0.95rem; margin-top: 6px; }
+table { border-collapse: collapse; width: 100%; margin: 0 0 14px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--soft); font-weight: 600; }
+.scroll { overflow-x: auto; }
+.rule { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; margin: 18px 0; max-width: none; }
+footer { margin-top: 60px; padding-top: 22px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.95rem; }
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  header { padding-top: 26px; }
+  .gallery { grid-template-columns: 1fr; }
+  .button { width: 100%; text-align: center; }
+}
+</style>
+
+</head>
+<body>
+<header>
+<h1>KC-10A Extender</h1>
+<p class="lead">An AI-controlled tanker for DCS World, with a centerline hose or a centerline boom. Free and open source, coffeeware.</p>
+<img src="img/boom_phantom.jpg" width="1920" height="1080" alt="KC-10A refueling a camouflaged F-4E Phantom from the boom">
+<div class="get">
+<a class="button" href="https://github.com/vmfa224-skunkworks/KC-10-Extender/releases/latest">Download the latest release</a>
+<span>Open Mod Manager package. Manual installation is also supported.</span>
+</div>
+</header>
+<main>
+
+<h2>Overview</h2>
+<p>The McDonnell Douglas KC-10A Extender comes in two types. The aircraft is AI-controlled only.</p>
+<div class="scroll"><table>
+<tr><th>Name in the Mission Editor</th><th>Type name</th><th>Refuels</th></tr>
+<tr><td>KC-10A Extender (224)</td><td><code>V224_KC10A</code></td><td>Receivers with a probe, from the centerline hose</td></tr>
+<tr><td>KC-10A Extender boom (224)</td><td><code>V224_KC10A_BOOM</code></td><td>Receivers with a receptacle</td></tr>
+</table></div>
+<ul>
+<li>Centerline hose that extends, follows the receiver and is reeled in again</li>
+<li>Boom that lowers, extends and follows the receiver, with working pilot director lights</li>
+<li>Turning fans in both wing engines</li>
+<li>Navigation lights, beacons and landing lights, and lamps that light the fin at night</li>
+<li>Three lower levels of detail</li>
+<li>One livery: 60th AMW Travis, aircraft 87-0119, on both types</li>
+<li>A <a href="https://github.com/vmfa224-skunkworks/KC-10-Extender/releases/download/v1.0.0/V224_KC-10A_paintkit_v1.0.0.zip">paint kit</a> for making your own</li>
+</ul>
+
+<h2 id="video">Video</h2>
+<figure><video controls preload="none" playsinline width="1920" height="1080" style="width:100%;height:auto" poster="img/video_poster.jpg"><source src="https://vmfa224-skunkworks.github.io/KC-46-Pegasus/video/tanker-pack.mp4" type="video/mp4"><a href="https://vmfa224-skunkworks.github.io/KC-46-Pegasus/video/tanker-pack.mp4">Download the video</a></video><figcaption>The KC-46A Pegasus, the A330 MRTT and the KC-10A Extender, captured in DCS World (1:32). Music: &ldquo;Into The Wilds&rdquo; by <a href="https://www.scottbuckley.com.au">Scott Buckley</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, shortened and faded.</figcaption></figure>
+
+<h2>Gallery</h2>
+<div class="gallery">
+<figure><img loading="lazy" src="img/hose_tomcat.jpg" width="1440" height="810" alt="KC-10A refueling an F-14 from the centerline hose"><figcaption>Centerline hose: F-14</figcaption></figure>
+<figure><img loading="lazy" src="img/hose_hornet.jpg" width="1920" height="1080" alt="KC-10A refueling a white F/A-18C from the centerline hose"><figcaption>Centerline hose: F/A-18C</figcaption></figure>
+<figure><img loading="lazy" src="img/boom_phantom.jpg" width="1920" height="1080" alt="KC-10A refueling a camouflaged F-4E Phantom from the boom"><figcaption>Boom: F-4E Phantom</figcaption></figure>
+<figure><img loading="lazy" src="img/boom_f15c.jpg" width="1920" height="1080" alt="KC-10A refueling an F-15C from the boom"><figcaption>Boom: F-15C</figcaption></figure>
+<figure><img loading="lazy" src="img/hose_above.jpg" width="1920" height="1080" alt="KC-10A with an F/A-18C on the hose, seen from behind and the left"><figcaption>F/A-18C on the hose, from behind</figcaption></figure>
+<figure><img loading="lazy" src="img/clouds.jpg" width="1920" height="1080" alt="KC-10A with an F/A-18C on the hose above clouds"><figcaption>F/A-18C on the hose, from above</figcaption></figure>
+<figure><img loading="lazy" src="img/night_boom.jpg" width="1920" height="1080" alt="KC-10A at night with the fin lit and an F-15C on the boom"><figcaption>Night refueling with the fin lit</figcaption></figure>
+<figure><img loading="lazy" src="img/takeoff.jpg" width="1920" height="1080" alt="KC-10A climbing away from an airfield"><figcaption>After takeoff</figcaption></figure>
+</div>
+<p style="margin-top:14px">All images were captured in DCS World.</p>
+
+<h2>Installation</h2>
+<ol>
+<li>Download the latest release and close DCS.</li>
+<li>If an earlier TEST package of this mod is installed, uninstall it in Open Mod Manager.</li>
+<li>Install the package. In Open Mod Manager, add the <code>.ozp</code> file to the library of your <code>Saved Games\DCS</code> channel and install it.
+For a manual installation, extract the <code>.ozp</code> file (a ZIP archive) and copy <code>Mods/aircraft/V224_KC10</code> from the <code>V224_KC10</code> folder to <code>Saved Games\DCS\Mods\aircraft</code>.</li>
+<li>Start DCS.</li>
+</ol>
+<p class="rule">In multiplayer, <strong>the server and all clients must run the same version</strong>.</p>
+
+<h2>Mission design</h2>
+<p>Both types are configured like any other tanker, with the Refueling task.</p>
+<p><strong>Receivers.</strong> Use the hose type for aircraft with a probe, such as the F/A-18C and the F-14. Use the boom type for aircraft with a receptacle, such as the F-15C, F-16C and F-4E.</p>
+<p><strong>Refueling track.</strong> 300 knots indicated at 15,000 to 20,000 ft is a good starting point. With a full aircraft, avoid a racetrack at 250 knots and 25,000 ft or at 210 knots and 15,000 ft.</p>
+<p><strong>Takeoff and landing.</strong> In our test a full aircraft (268 t) lifted off after a ground run of 2,440 m (8,000 ft). Plan with a longer runway. For landing we recommend 183 t or less, which is about 74 t of fuel.</p>
+
+<h2>Test status</h2>
+<p>On a dedicated server, the AI took off at 125, 190 and 268 t and landed at 124 and 184 t. It held 300 and 250 knots at 20,000 ft with full fuel. AI-controlled receivers took fuel from both types: an F/A-18C from the hose at about 275 knots, an F-16C from the boom at 299 knots. Some results come from test builds before 1.0.0.</p>
+<p>A player has refueled an F/A-18C from the hose. The boom has not been tested by a player yet. That is still in work. Please report problems through the <a href="https://github.com/vmfa224-skunkworks/KC-10-Extender/issues">issue tracker</a>.</p>
+
+<h2>Known issues</h2>
+<ul>
+<li>The engine fans stand still on the ground and while the landing gear is down.</li>
+<li>The tail engine has no visible fan.</li>
+<li>Flaps, slats, ailerons, spoilers, rudders and elevators do not move.</li>
+<li>In our test at 184 t the aircraft needed about 2,320 m after touchdown to slow down. Use a long runway for heavy landings.</li>
+<li>The boom has not been tested by a player yet. That is still in work.</li>
+</ul>
+
+<h2>Source</h2>
+<p>The 3D model is generated by Python scripts in Blender. The scripts, the Lua definition and the build instructions are available <a href="https://github.com/vmfa224-skunkworks/KC-10-Extender">on GitHub</a>.</p>
+
+<h2>More from VMFA-224 Skunkworks</h2>
+<ul>
+<li><a href="https://vmfa224-skunkworks.github.io/KC-46-Pegasus/">KC-46A Pegasus</a> and <a href="https://vmfa224-skunkworks.github.io/A330-MRTT/">A330 MRTT</a>: two more AI tankers</li>
+<li><a href="https://vmfa224-skunkworks.github.io/MQ-25-Stingray/">MQ-25 Stingray</a>: an AI carrier-based tanker</li>
+<li><a href="https://skunkworks.v224.org/projects/aegis/">AEGIS IADS</a>: an integrated air defense network for DCS World missions, in a single script</li>
+<li><a href="https://skunkworks.v224.org/">All projects and documentation</a></li>
+</ul>
+</main>
+
+<footer>
+<p>Free and open source, <a href="https://github.com/vmfa224-skunkworks/KC-10-Extender/blob/main/LICENSE">coffeeware</a>. Copyright (C) 2026 VMFA-224 Skunkworks contributors. <a href="https://github.com/vmfa224-skunkworks/KC-10-Extender/blob/main/NOTICE.md">Notice</a></p>
+<p>Not made or supported by Eagle Dynamics, Boeing or the U.S. Air Force.</p>
+</footer>
+</body>
+</html>
